@@ -1,0 +1,132 @@
+﻿@model List<BestDeal>
+
+<div class="section best-deal">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <div class="section-heading">
+                    <h6>| Best Deal</h6>
+                    <h2></h2>
+                </div>
+            </div>
+            <div class="col-lg-12">
+                <div class="tabs-content">
+                    <div class="row">
+                        <div class="nav-wrapper ">
+                            <ul class="nav nav-tabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="appartment-tab" data-bs-toggle="tab" data-bs-target="#appartment" type="button" role="tab" aria-controls="appartment" aria-selected="true">Appartment</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="villa-tab" data-bs-toggle="tab" data-bs-target="#villa" type="button" role="tab" aria-controls="villa" aria-selected="false">Villa House</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="penthouse-tab" data-bs-toggle="tab" data-bs-target="#penthouse" type="button" role="tab" aria-controls="penthouse" aria-selected="false">Penthouse</button>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="myTabContent">
+
+                                <div class="tab-pane fade show active" id="appartment" role="tabpanel" aria-labelledby="appartment-tab">
+                                    <div class="row">
+
+                                    @foreach (var item in Model.Where(i => i.HouseType == "Apartman"))
+                                    {
+                                        <div class="col-lg-3">
+                                            <div class="info-table">
+                                                <ul>
+                                                    <li>Total Flat Space <span>@item.TotalFlatSpace</span></li>
+                                                    <li>Floor number <span>@item.FloorNumber</span></li>
+                                                    <li>Number of rooms <span>@item.RoomCount</span></li>
+                                                    <li>Parking Available <span>@item.ParkingArea</span></li>
+                                                    <li>Payment Process <span>@item.Payment</span></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <img src="~/assets/images/deal-01.jpg" alt="">
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <h4>Extra Info About Property</h4>
+                                            <p>
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do eiusmod tempor pack incididunt ut labore et dolore magna aliqua quised ipsum suspendisse.
+                                                <br><br>When you need free CSS templates, you can simply type TemplateMo in any search engine website. In addition, you can type TemplateMo Portfolio, TemplateMo One Page Layouts, etc.
+                                            </p>
+                                            <div class="icon-button">
+                                                <a href="property-details.html"><i class="fa fa-calendar"></i> Schedule a visit</a>
+                                            </div>
+                                        </div>
+                                    }
+                                    </div>
+                                </div>
+
+                            <div class="tab-pane fade show" id="villa" role="tabpanel" aria-labelledby="appartment-tab">
+                                <div class="row">
+
+                                    @foreach (var item in Model.Where(i => i.HouseType == "Villa"))
+                                    {
+                                        <div class="col-lg-3">
+                                            <div class="info-table">
+                                                <ul>
+                                                    <li>Total Flat Space <span>@item.TotalFlatSpace</span></li>
+                                                    <li>Floor number <span>@item.FloorNumber</span></li>
+                                                    <li>Number of rooms <span>@item.RoomCount</span></li>
+                                                    <li>Parking Available <span>@item.ParkingArea</span></li>
+                                                    <li>Payment Process <span>@item.Payment</span></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <img src="~/assets/images/deal-02.jpg" alt="">
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <h4>Extra Info About Property</h4>
+                                            <p>
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do eiusmod tempor pack incididunt ut labore et dolore magna aliqua quised ipsum suspendisse.
+                                                <br><br>When you need free CSS templates, you can simply type TemplateMo in any search engine website. In addition, you can type TemplateMo Portfolio, TemplateMo One Page Layouts, etc.
+                                            </p>
+                                            <div class="icon-button">
+                                                <a href="property-details.html"><i class="fa fa-calendar"></i> Schedule a visit</a>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                            <div class="tab-pane fade show" id="penthouse" role="tabpanel" aria-labelledby="appartment-tab">
+                                <div class="row">
+
+                                    @foreach (var item in Model.Where(i => i.HouseType == "Süper Villa"))
+                                    {
+                                        <div class="col-lg-3">
+                                            <div class="info-table">
+                                                <ul>
+                                                    <li>Total Flat Space <span>@item.TotalFlatSpace</span></li>
+                                                    <li>Floor number <span>@item.FloorNumber</span></li>
+                                                    <li>Number of rooms <span>@item.RoomCount</span></li>
+                                                    <li>Parking Available <span>@item.ParkingArea</span></li>
+                                                    <li>Payment Process <span>@item.Payment</span></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <img src="~/assets/images/deal-03.jpg" alt="">
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <h4>Extra Info About Property</h4>
+                                            <p>
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do eiusmod tempor pack incididunt ut labore et dolore magna aliqua quised ipsum suspendisse.
+                                                <br><br>When you need free CSS templates, you can simply type TemplateMo in any search engine website. In addition, you can type TemplateMo Portfolio, TemplateMo One Page Layouts, etc.
+                                            </p>
+                                            <div class="icon-button">
+                                                <a href="property-details.html"><i class="fa fa-calendar"></i> Schedule a visit</a>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,16 @@
+﻿@model List<HomePage>
+
+<div class="main-banner">
+    <div class="owl-carousel owl-banner">
+        @foreach (var item in Model)
+        {
+            <div class="item item-1">
+                <div class="header-text">
+                    <span class="category">@item.City</span>
+                    <h2><br>@item.Text</h2>
+                </div>
+            </div>
+        }    
+        </div>
+    </div>
+</div>

@@ -1,0 +1,60 @@
+﻿@model Villa_Project.Models.VideoView
+
+
+<div class="video section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 offset-lg-4">
+                <div class="section-heading text-center">
+                    <h6>| Video View</h6>
+                    <h2>@Model.Text</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="video-content">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-10 offset-lg-1">
+                <div class="video-frame">
+                    <img src="~/assets/images/video-frame.jpg" alt="">
+                    <a href="@Model.VideoUrl" target="_blank"><i class="fa fa-play"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fun-facts">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="wrapper">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <div class="counter">
+                                <h2 class="timer count-title count-number" data-to="@Model.FinishedCount" data-speed="1000"></h2>
+                                <p class="count-text "><br>@Model.FinishedText</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="counter">
+                                <h2 class="timer count-title count-number" data-to="@Model.YearsCount" data-speed="1000"></h2>
+                                <p class="count-text "><br>@Model.YearsText</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="counter">
+                                <h2 class="timer count-title count-number" data-to="@Model.AwardsCount" data-speed="1000"></h2>
+                                <p class="count-text "><br>@Model.AwardsText</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
